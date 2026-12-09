@@ -1,0 +1,8 @@
+{
+  "alpha": 4.0,
+  "motion_loss": 0.3910433053970337,
+  "color_loss": 0.010859626345336437,
+  "motion_grad_norm_first_weight": 0.42110371589660645,
+  "max_update_first_weight": 1.0013580322265625e-05,
+  "raft_unchanged": true
+}
